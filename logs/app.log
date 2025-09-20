@@ -1,0 +1,32 @@
+2025-09-20T16:46:49.479-05:00  INFO 5156 --- [cuentas] [main] m.cuentas.CuentasApplication             : Starting CuentasApplication using Java 21.0.8 with PID 5156 (A:\Laboral\Descargas\microservicios\cuentas\target\classes started by Infodec in A:\Laboral\Descargas\microservicios)
+2025-09-20T16:46:49.492-05:00  INFO 5156 --- [cuentas] [main] m.cuentas.CuentasApplication             : The following 1 profile is active: "dev"
+2025-09-20T16:46:52.678-05:00  INFO 5156 --- [cuentas] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-09-20T16:46:53.435-05:00  INFO 5156 --- [cuentas] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 605 ms. Found 2 JPA repository interfaces.
+2025-09-20T16:46:56.326-05:00  INFO 5156 --- [cuentas] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2025-09-20T16:46:56.375-05:00  INFO 5156 --- [cuentas] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-09-20T16:46:56.376-05:00  INFO 5156 --- [cuentas] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.46]
+2025-09-20T16:46:56.540-05:00  INFO 5156 --- [cuentas] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-09-20T16:46:56.541-05:00  INFO 5156 --- [cuentas] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 6909 ms
+2025-09-20T16:46:56.850-05:00  INFO 5156 --- [cuentas] [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-09-20T16:46:56.957-05:00  INFO 5156 --- [cuentas] [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.29.Final
+2025-09-20T16:46:57.078-05:00  INFO 5156 --- [cuentas] [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-09-20T16:46:58.073-05:00  INFO 5156 --- [cuentas] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-09-20T16:46:58.131-05:00  INFO 5156 --- [cuentas] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-09-20T16:46:58.469-05:00  INFO 5156 --- [cuentas] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:file:./data/testdb user=SA
+2025-09-20T16:46:58.475-05:00  INFO 5156 --- [cuentas] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-09-20T16:46:58.560-05:00  INFO 5156 --- [cuentas] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 2.3.232
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-09-20T16:46:59.658-05:00  INFO 5156 --- [cuentas] [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-09-20T16:46:59.735-05:00  INFO 5156 --- [cuentas] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-09-20T16:47:00.458-05:00  WARN 5156 --- [cuentas] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-09-20T16:47:01.154-05:00  INFO 5156 --- [cuentas] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2025-09-20T16:47:01.163-05:00  INFO 5156 --- [cuentas] [main] m.cuentas.CuentasApplication             : Started CuentasApplication in 13.119 seconds (process running for 14.137)
+2025-09-20T16:47:11.348-05:00  INFO 5156 --- [cuentas] [http-nio-8080-exec-5] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-09-20T16:47:11.349-05:00  INFO 5156 --- [cuentas] [http-nio-8080-exec-5] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-09-20T16:47:11.352-05:00  INFO 5156 --- [cuentas] [http-nio-8080-exec-5] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms

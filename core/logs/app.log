@@ -1,0 +1,97 @@
+2025-09-20T11:54:30.831-05:00  INFO 4180 --- [core] [main] microservice.core.CoreApplication        : Starting CoreApplication using Java 21.0.8 with PID 4180 (A:\Laboral\Descargas\core\target\classes started by Infodec in A:\Laboral\Descargas\core)
+2025-09-20T11:54:30.834-05:00  INFO 4180 --- [core] [main] microservice.core.CoreApplication        : The following 1 profile is active: "dev"
+2025-09-20T11:54:31.939-05:00  INFO 4180 --- [core] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-09-20T11:54:32.022-05:00  INFO 4180 --- [core] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 67 ms. Found 1 JPA repository interface.
+2025-09-20T11:54:32.862-05:00  INFO 4180 --- [core] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2025-09-20T11:54:32.892-05:00  INFO 4180 --- [core] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-09-20T11:54:32.894-05:00  INFO 4180 --- [core] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.46]
+2025-09-20T11:54:33.090-05:00  INFO 4180 --- [core] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-09-20T11:54:33.090-05:00  INFO 4180 --- [core] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2194 ms
+2025-09-20T11:54:33.321-05:00  INFO 4180 --- [core] [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-09-20T11:54:33.411-05:00  INFO 4180 --- [core] [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.29.Final
+2025-09-20T11:54:33.458-05:00  INFO 4180 --- [core] [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-09-20T11:54:33.915-05:00  INFO 4180 --- [core] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-09-20T11:54:33.955-05:00  INFO 4180 --- [core] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-09-20T11:54:34.224-05:00  INFO 4180 --- [core] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:file:./data/testdbcore user=SA
+2025-09-20T11:54:34.226-05:00  INFO 4180 --- [core] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-09-20T11:54:34.295-05:00  INFO 4180 --- [core] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 2.3.232
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-09-20T11:54:35.175-05:00  INFO 4180 --- [core] [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-09-20T11:54:35.240-05:00  INFO 4180 --- [core] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-09-20T11:54:35.846-05:00  WARN 4180 --- [core] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-09-20T11:54:36.333-05:00  INFO 4180 --- [core] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2025-09-20T11:54:36.343-05:00  INFO 4180 --- [core] [main] microservice.core.CoreApplication        : Started CoreApplication in 6.214 seconds (process running for 6.697)
+2025-09-20T11:55:12.434-05:00  INFO 4180 --- [core] [http-nio-8080-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-09-20T11:55:12.436-05:00  INFO 4180 --- [core] [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-09-20T11:55:12.437-05:00  INFO 4180 --- [core] [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2025-09-20T12:01:16.678-05:00  INFO 22212 --- [core] [main] microservice.core.CoreApplication        : Starting CoreApplication using Java 21.0.8 with PID 22212 (A:\Laboral\Descargas\core\target\classes started by Infodec in A:\Laboral\Descargas\core)
+2025-09-20T12:01:16.681-05:00  INFO 22212 --- [core] [main] microservice.core.CoreApplication        : The following 1 profile is active: "dev"
+2025-09-20T12:01:17.620-05:00  INFO 22212 --- [core] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-09-20T12:01:17.686-05:00  INFO 22212 --- [core] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 53 ms. Found 1 JPA repository interface.
+2025-09-20T12:01:18.166-05:00  INFO 22212 --- [core] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2025-09-20T12:01:18.179-05:00  INFO 22212 --- [core] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-09-20T12:01:18.179-05:00  INFO 22212 --- [core] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.46]
+2025-09-20T12:01:18.249-05:00  INFO 22212 --- [core] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-09-20T12:01:18.249-05:00  INFO 22212 --- [core] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1512 ms
+2025-09-20T12:01:18.442-05:00  INFO 22212 --- [core] [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-09-20T12:01:18.510-05:00  INFO 22212 --- [core] [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.29.Final
+2025-09-20T12:01:18.543-05:00  INFO 22212 --- [core] [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-09-20T12:01:18.795-05:00  INFO 22212 --- [core] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-09-20T12:01:18.833-05:00  INFO 22212 --- [core] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-09-20T12:01:19.071-05:00  INFO 22212 --- [core] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:file:./data/testdbcore user=SA
+2025-09-20T12:01:19.074-05:00  INFO 22212 --- [core] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-09-20T12:01:19.174-05:00  INFO 22212 --- [core] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 2.3.232
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-09-20T12:01:20.073-05:00  INFO 22212 --- [core] [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-09-20T12:01:20.134-05:00  INFO 22212 --- [core] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-09-20T12:01:20.482-05:00  WARN 22212 --- [core] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-09-20T12:01:20.852-05:00  INFO 22212 --- [core] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2025-09-20T12:01:20.862-05:00  INFO 22212 --- [core] [main] microservice.core.CoreApplication        : Started CoreApplication in 4.658 seconds (process running for 5.057)
+2025-09-20T12:01:24.842-05:00  INFO 22212 --- [core] [http-nio-8080-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-09-20T12:01:24.842-05:00  INFO 22212 --- [core] [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-09-20T12:01:24.844-05:00  INFO 22212 --- [core] [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2025-09-20T12:02:55.287-05:00  WARN 22212 --- [core] [http-nio-8080-exec-10] .w.s.m.s.DefaultHandlerExceptionResolver : Resolved [org.springframework.http.converter.HttpMessageNotReadableException: JSON parse error: Cannot deserialize value of type `microservice.core.EstadoCuenta` from String "OTRO": not one of the values accepted for Enum class: [SALDADA, CANCELADA, VIGENTE, ELIMINADA]]
+2025-09-20T12:04:20.832-05:00  INFO 22784 --- [core] [main] microservice.core.CoreApplication        : Starting CoreApplication using Java 21.0.8 with PID 22784 (A:\Laboral\Descargas\core\target\classes started by Infodec in A:\Laboral\Descargas\core)
+2025-09-20T12:04:20.836-05:00  INFO 22784 --- [core] [main] microservice.core.CoreApplication        : The following 1 profile is active: "dev"
+2025-09-20T12:04:21.847-05:00  INFO 22784 --- [core] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-09-20T12:04:21.946-05:00  INFO 22784 --- [core] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 83 ms. Found 1 JPA repository interface.
+2025-09-20T12:04:22.500-05:00  INFO 22784 --- [core] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2025-09-20T12:04:22.530-05:00  INFO 22784 --- [core] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-09-20T12:04:22.531-05:00  INFO 22784 --- [core] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.46]
+2025-09-20T12:04:22.670-05:00  INFO 22784 --- [core] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-09-20T12:04:22.673-05:00  INFO 22784 --- [core] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1780 ms
+2025-09-20T12:04:22.981-05:00  INFO 22784 --- [core] [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-09-20T12:04:23.040-05:00  INFO 22784 --- [core] [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.29.Final
+2025-09-20T12:04:23.092-05:00  INFO 22784 --- [core] [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-09-20T12:04:23.428-05:00  INFO 22784 --- [core] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-09-20T12:04:23.456-05:00  INFO 22784 --- [core] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-09-20T12:04:23.691-05:00  INFO 22784 --- [core] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:file:./data/testdbcore user=SA
+2025-09-20T12:04:23.695-05:00  INFO 22784 --- [core] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-09-20T12:04:23.777-05:00  INFO 22784 --- [core] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 2.3.232
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-09-20T12:04:24.405-05:00  INFO 22784 --- [core] [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-09-20T12:04:24.450-05:00  INFO 22784 --- [core] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-09-20T12:04:24.805-05:00  WARN 22784 --- [core] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-09-20T12:04:25.219-05:00  INFO 22784 --- [core] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2025-09-20T12:04:25.230-05:00  INFO 22784 --- [core] [main] microservice.core.CoreApplication        : Started CoreApplication in 4.884 seconds (process running for 5.234)
+2025-09-20T12:04:28.329-05:00  INFO 22784 --- [core] [http-nio-8080-exec-4] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-09-20T12:04:28.329-05:00  INFO 22784 --- [core] [http-nio-8080-exec-4] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-09-20T12:04:28.331-05:00  INFO 22784 --- [core] [http-nio-8080-exec-4] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms

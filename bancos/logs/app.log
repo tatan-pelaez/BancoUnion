@@ -1,0 +1,82 @@
+2025-09-20T10:55:28.146-05:00  INFO 7768 --- [bancos] [main] microservice.bancos.BancosApplication    : Starting BancosApplication using Java 21.0.8 with PID 7768 (A:\Laboral\Descargas\bancos\target\classes started by Infodec in A:\Laboral\Descargas\bancos)
+2025-09-20T10:55:28.148-05:00  INFO 7768 --- [bancos] [main] microservice.bancos.BancosApplication    : The following 1 profile is active: "dev"
+2025-09-20T10:55:29.233-05:00  INFO 7768 --- [bancos] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-09-20T10:55:29.364-05:00  INFO 7768 --- [bancos] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 109 ms. Found 1 JPA repository interface.
+2025-09-20T10:55:29.919-05:00  INFO 7768 --- [bancos] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8070 (http)
+2025-09-20T10:55:29.937-05:00  INFO 7768 --- [bancos] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-09-20T10:55:29.938-05:00  INFO 7768 --- [bancos] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.46]
+2025-09-20T10:55:30.085-05:00  INFO 7768 --- [bancos] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-09-20T10:55:30.085-05:00  INFO 7768 --- [bancos] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1888 ms
+2025-09-20T10:55:30.288-05:00  INFO 7768 --- [bancos] [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-09-20T10:55:30.373-05:00  INFO 7768 --- [bancos] [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.29.Final
+2025-09-20T10:55:30.422-05:00  INFO 7768 --- [bancos] [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-09-20T10:55:30.730-05:00  INFO 7768 --- [bancos] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-09-20T10:55:30.768-05:00  INFO 7768 --- [bancos] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-09-20T10:55:31.023-05:00  INFO 7768 --- [bancos] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:file:./data/testdb user=SA
+2025-09-20T10:55:31.025-05:00  INFO 7768 --- [bancos] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-09-20T10:55:31.101-05:00  INFO 7768 --- [bancos] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 2.3.232
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-09-20T10:55:31.896-05:00  INFO 7768 --- [bancos] [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-09-20T10:55:31.969-05:00  INFO 7768 --- [bancos] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-09-20T10:55:32.436-05:00  WARN 7768 --- [bancos] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-09-20T10:55:32.829-05:00  WARN 7768 --- [bancos] [main] ConfigServletWebServerApplicationContext : Exception encountered during context initialization - cancelling refresh attempt: org.springframework.context.ApplicationContextException: Failed to start bean 'webServerStartStop'
+2025-09-20T10:55:32.831-05:00  INFO 7768 --- [bancos] [main] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-09-20T10:55:32.834-05:00  INFO 7768 --- [bancos] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-09-20T10:55:32.841-05:00  INFO 7768 --- [bancos] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2025-09-20T10:55:32.856-05:00  INFO 7768 --- [bancos] [main] .s.b.a.l.ConditionEvaluationReportLogger : 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2025-09-20T10:55:32.876-05:00 ERROR 7768 --- [bancos] [main] o.s.b.d.LoggingFailureAnalysisReporter   : 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Web server failed to start. Port 8070 was already in use.
+
+Action:
+
+Identify and stop the process that's listening on port 8070 or configure this application to listen on another port.
+
+2025-09-20T11:06:08.789-05:00  INFO 17720 --- [bancos] [main] microservice.bancos.BancosApplication    : Starting BancosApplication using Java 21.0.8 with PID 17720 (A:\Laboral\Descargas\bancos\target\classes started by Infodec in A:\Laboral\Descargas\bancos)
+2025-09-20T11:06:08.792-05:00  INFO 17720 --- [bancos] [main] microservice.bancos.BancosApplication    : The following 1 profile is active: "dev"
+2025-09-20T11:06:09.556-05:00  INFO 17720 --- [bancos] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-09-20T11:06:09.620-05:00  INFO 17720 --- [bancos] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 50 ms. Found 1 JPA repository interface.
+2025-09-20T11:06:10.429-05:00  INFO 17720 --- [bancos] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8091 (http)
+2025-09-20T11:06:10.447-05:00  INFO 17720 --- [bancos] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-09-20T11:06:10.448-05:00  INFO 17720 --- [bancos] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.46]
+2025-09-20T11:06:10.529-05:00  INFO 17720 --- [bancos] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-09-20T11:06:10.530-05:00  INFO 17720 --- [bancos] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1680 ms
+2025-09-20T11:06:10.685-05:00  INFO 17720 --- [bancos] [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-09-20T11:06:10.757-05:00  INFO 17720 --- [bancos] [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.29.Final
+2025-09-20T11:06:10.806-05:00  INFO 17720 --- [bancos] [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-09-20T11:06:11.175-05:00  INFO 17720 --- [bancos] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-09-20T11:06:11.274-05:00  INFO 17720 --- [bancos] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-09-20T11:06:11.530-05:00  INFO 17720 --- [bancos] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:file:./data/testdb user=SA
+2025-09-20T11:06:11.533-05:00  INFO 17720 --- [bancos] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-09-20T11:06:11.592-05:00  INFO 17720 --- [bancos] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 2.3.232
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-09-20T11:06:12.258-05:00  INFO 17720 --- [bancos] [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-09-20T11:06:12.314-05:00  INFO 17720 --- [bancos] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-09-20T11:06:12.759-05:00  WARN 17720 --- [bancos] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-09-20T11:06:13.242-05:00  INFO 17720 --- [bancos] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8091 (http) with context path '/'
+2025-09-20T11:06:13.257-05:00  INFO 17720 --- [bancos] [main] microservice.bancos.BancosApplication    : Started BancosApplication in 4.946 seconds (process running for 5.281)
+2025-09-20T11:13:30.796-05:00  INFO 17720 --- [bancos] [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-09-20T11:13:30.809-05:00  INFO 17720 --- [bancos] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-09-20T11:13:30.813-05:00  INFO 17720 --- [bancos] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-09-20T11:13:30.816-05:00  INFO 17720 --- [bancos] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-09-20T11:13:30.824-05:00  INFO 17720 --- [bancos] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
